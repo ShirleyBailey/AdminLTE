@@ -1,5 +1,5 @@
 /*!
- *   AdminLTE v3.0.0-rc.5
+ *   AdminLTE v3.0.0-rc.6
  *     Only Components
  *   Author: Colorlib
  *	 Website: AdminLTE.io <http://adminlte.io>
@@ -4629,6 +4629,10 @@ html.maximized-card {
 .toast.bg-gray-dark .toast-header {
   background: rgba(52, 58, 64, 0.85);
   color: #ffffff;
+}
+
+.btn.disabled, .btn:disabled {
+  cursor: not-allowed;
 }
 
 .btn.btn-flat {
